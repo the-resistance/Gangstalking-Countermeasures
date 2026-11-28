@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://the-resistance.github.io/Gangstalking-Countermeasures/sitemap.xml
