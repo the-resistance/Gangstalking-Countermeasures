@@ -7,7 +7,6 @@ Created: 2026-11-16T16:05:25-06:00
 Last Updated: 2026-11-28T23:59:01Z
 layout: default
 title: "Gangstalking Countermeasures — Khalisti | BlitzWaffe Defense"
-description: Research into technology misuse, human dignity, scientific evidence, ethical safeguards, and lawful accountability.
 description: "Research archive examining auditory phenomena, surveillance technology, evidence preservation, research ethics, and lawful accountability."
 ---
 
