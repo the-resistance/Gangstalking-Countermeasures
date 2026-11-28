@@ -71,6 +71,48 @@ Build a coherent public research resource that advances scientific understanding
 
 [Repository overview](README.md) · [Versioning policy](governance/VERSIONING.md) · [Anti-drift policy](governance/ANTI_DRIFT.md)
 
+## Reported scenarios and protective resources
+
+The following categories describe reported experiences and research questions, not established tactics or identified operators. Each distinguishes observations, possible explanations, supporting literature and protective resources.
+
+### 1. Audible beeping during transitions
+
+The author reports recurring beeps around changes in activity or awakening. Conditioning and intentional signaling are hypotheses, not established causes. Equipment alerts, environmental sounds and hearing-related phenomena are alternative explanations.
+
+- [Original scenario and investigation record](scenarios/001-audible-beeping-transitioning.md)
+- [Evidence preservation](manual/06-evidence-preservation.md)
+- [Independent assessment and lawful assistance](docs/research/REGULATORY-OVERSIGHT-AND-REDRESS.md)
+
+### 2. Reported aerial observations and apparent speed matching
+
+The author describes apparent drone movement coinciding with vehicle travel. Apparent relative movement alone cannot establish tracking, identity, intent or coordination. Maintain normal safe driving, avoid pursuit or confrontation, and seek independent assessment of any specific aviation safety concern. Historical source records and incident-specific corroboration remain to be located.
+
+### 3. Unexplained perceived speech and auditory technology research
+
+The author reports perceived voices and questions whether acoustic or electromagnetic mechanisms could be involved. The existence of laboratory auditory effects does not establish the source of an individual experience. Ordinary audio sources, hearing-related phenomena and other explanations warrant independent assessment.
+
+- [Frey (1962): modulated electromagnetic energy and auditory perception](https://doi.org/10.1152/jappl.1962.17.4.689)
+- [Ciglar (2010): ultrasound-based audible and tactile sound](https://doi.org/10.5281/zenodo.1177745)
+- [NIST IR 8387: digital evidence preservation](https://doi.org/10.6028/NIST.IR.8387)
+- [Scientific bibliography and source limitations](docs/research/PHASE-2A-SCIENTIFIC-BIBLIOGRAPHY.md)
+- [Technology research](manual/04-technology-research.md)
+
+Audio amplification and processing can introduce or emphasize noise and speech-like artifacts; they do not independently establish intelligible speech or its origin. Preserve existing original recordings without alteration and seek qualified audio and hearing assessment. News reports, funding claims and online modulation theories require source verification before inclusion as supporting evidence.
+
+#### Community research hypothesis — PWM and nonlinear junction effects
+
+A Reddit contributor, [u/chigguntendies](https://www.reddit.com/user/chigguntendies/), described perceived speech associated with operating household mechanical equipment and proposed pulse-width modulation (PWM), electromagnetic interference and nonlinear junction effects as possible explanations. Attribution is based on supplied screenshots; the profile link is not a comment permalink. These are established engineering concepts, but their connection to the reported experience has not been demonstrated. Independent laboratory assessment should consider ordinary equipment noise, acoustic perception and signal-processing artifacts as competing explanations.
+
+#### Historical media coverage — KMIR News 6, Palm Springs area (2012)
+
+In the report *Electronic Harassment: Voices in My Mind*, reporter [Angela Monroe](https://muckrack.com/angela-monroe) interviewed three Coachella Valley residents who described hearing voices and suspected electronic harassment. One described moving from the San Diego area to Palm Springs; another reported perceived voices following suspected vehicular stalking; a third reported onset during chemotherapy. The broadcast also discussed a support initiative in Johnson Valley.
+
+The report presented the interviewees' technological hypotheses alongside a local psychiatrist's assessment that objective evidence did not establish those explanations. The broadcast documents public complaints and differing interpretations, not verified deployment of voice-to-skull technology.
+
+**Broadcaster:** [KMIR-TV / NBC Palm Springs — official station website](https://www.nbcpalmsprings.com/). The station website is a publisher reference, not the original report archive.
+
+**Source:** [KMIR News 6 broadcast — YouTube](https://www.youtube.com/watch?v=JmE4oTXYmf4). Summary based on the supplied auto-generated English transcript, lines 1–133. Exact quotations, broadcast date and video availability have not been independently checked; the URL is a previously recorded candidate.
+
 ## Revision History
 
 | Version | Timestamp | Description | Author |
