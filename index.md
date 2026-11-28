@@ -71,6 +71,34 @@ Build a coherent public research resource that advances scientific understanding
 
 [Repository overview](README.md) · [Versioning policy](governance/VERSIONING.md) · [Anti-drift policy](governance/ANTI_DRIFT.md)
 
+## Reported scenarios and protective resources
+
+The following categories describe reported experiences and research questions, not established tactics or identified operators. Each distinguishes observations, possible explanations, supporting literature and protective resources.
+
+### 1. Audible beeping during transitions
+
+The author reports recurring beeps around changes in activity or awakening. Conditioning and intentional signaling are hypotheses, not established causes. Equipment alerts, environmental sounds and hearing-related phenomena are alternative explanations.
+
+- [Original scenario and investigation record](scenarios/001-audible-beeping-transitioning.md)
+- [Evidence preservation](manual/06-evidence-preservation.md)
+- [Independent assessment and lawful assistance](docs/research/REGULATORY-OVERSIGHT-AND-REDRESS.md)
+
+### 2. Reported aerial observations and apparent speed matching
+
+The author describes apparent drone movement coinciding with vehicle travel. Apparent relative movement alone cannot establish tracking, identity, intent or coordination. Maintain normal safe driving, avoid pursuit or confrontation, and seek independent assessment of any specific aviation safety concern. Historical source records and incident-specific corroboration remain to be located.
+
+### 3. Unexplained perceived speech and auditory technology research
+
+The author reports perceived voices and questions whether acoustic or electromagnetic mechanisms could be involved. The existence of laboratory auditory effects does not establish the source of an individual experience. Ordinary audio sources, hearing-related phenomena and other explanations warrant independent assessment.
+
+- [Frey (1962): modulated electromagnetic energy and auditory perception](https://doi.org/10.1152/jappl.1962.17.4.689)
+- [Ciglar (2010): ultrasound-based audible and tactile sound](https://doi.org/10.5281/zenodo.1177745)
+- [NIST IR 8387: digital evidence preservation](https://doi.org/10.6028/NIST.IR.8387)
+- [Scientific bibliography and source limitations](docs/research/PHASE-2A-SCIENTIFIC-BIBLIOGRAPHY.md)
+- [Technology research](manual/04-technology-research.md)
+
+Audio amplification and processing can introduce or emphasize noise and speech-like artifacts; they do not independently establish intelligible speech or its origin. Preserve existing original recordings without alteration and seek qualified audio and hearing assessment. News reports, funding claims and online modulation theories require source verification before inclusion as supporting evidence.
+
 ## Revision History
 
 | Version | Timestamp | Description | Author |
