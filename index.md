@@ -105,6 +105,8 @@ In the report *Electronic Harassment: Voices in My Mind*, reporter Angela Monroe
 
 The report presented the interviewees' technological hypotheses alongside a local psychiatrist's assessment that objective evidence did not establish those explanations. The broadcast documents public complaints and differing interpretations, not verified deployment of voice-to-skull technology.
 
+**Broadcaster:** [KMIR-TV / NBC Palm Springs — official station website](https://www.nbcpalmsprings.com/). The station website is a publisher reference, not the original report archive.
+
 **Source:** [KMIR News 6 broadcast — YouTube](https://www.youtube.com/watch?v=JmE4oTXYmf4). Summary based on the supplied auto-generated English transcript, lines 1–133. Exact quotations, broadcast date and video availability have not been independently checked; the URL is a previously recorded candidate.
 
 ## Revision History
