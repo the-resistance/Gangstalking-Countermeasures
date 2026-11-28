@@ -101,7 +101,7 @@ Audio amplification and processing can introduce or emphasize noise and speech-l
 
 #### Historical media coverage — KMIR News 6, Palm Springs area (2012)
 
-In the report *Electronic Harassment: Voices in My Mind*, reporter Angela Monroe interviewed three Coachella Valley residents who described hearing voices and suspected electronic harassment. One described moving from the San Diego area to Palm Springs; another reported perceived voices following suspected vehicular stalking; a third reported onset during chemotherapy. The broadcast also discussed a support initiative in Johnson Valley.
+In the report *Electronic Harassment: Voices in My Mind*, reporter [Angela Monroe](https://muckrack.com/angela-monroe) interviewed three Coachella Valley residents who described hearing voices and suspected electronic harassment. One described moving from the San Diego area to Palm Springs; another reported perceived voices following suspected vehicular stalking; a third reported onset during chemotherapy. The broadcast also discussed a support initiative in Johnson Valley.
 
 The report presented the interviewees' technological hypotheses alongside a local psychiatrist's assessment that objective evidence did not establish those explanations. The broadcast documents public complaints and differing interpretations, not verified deployment of voice-to-skull technology.
 
