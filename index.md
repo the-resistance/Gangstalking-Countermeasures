@@ -99,6 +99,10 @@ The author reports perceived voices and questions whether acoustic or electromag
 
 Audio amplification and processing can introduce or emphasize noise and speech-like artifacts; they do not independently establish intelligible speech or its origin. Preserve existing original recordings without alteration and seek qualified audio and hearing assessment. News reports, funding claims and online modulation theories require source verification before inclusion as supporting evidence.
 
+#### Community research hypothesis — PWM and nonlinear junction effects
+
+A Reddit contributor, [u/chigguntendies](https://www.reddit.com/user/chigguntendies/), described perceived speech associated with operating household mechanical equipment and proposed pulse-width modulation (PWM), electromagnetic interference and nonlinear junction effects as possible explanations. Attribution is based on supplied screenshots; the profile link is not a comment permalink. These are established engineering concepts, but their connection to the reported experience has not been demonstrated. Independent laboratory assessment should consider ordinary equipment noise, acoustic perception and signal-processing artifacts as competing explanations.
+
 #### Historical media coverage — KMIR News 6, Palm Springs area (2012)
 
 In the report *Electronic Harassment: Voices in My Mind*, reporter [Angela Monroe](https://muckrack.com/angela-monroe) interviewed three Coachella Valley residents who described hearing voices and suspected electronic harassment. One described moving from the San Diego area to Palm Springs; another reported perceived voices following suspected vehicular stalking; a third reported onset during chemotherapy. The broadcast also discussed a support initiative in Johnson Valley.
