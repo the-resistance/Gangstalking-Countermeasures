@@ -2,6 +2,29 @@
 
 This file records completed repository documentation changes in reverse chronological order. See the [Versioning Policy](governance/VERSIONING.md) for entry requirements.
 
+## 2026-11-29
+
+| Timestamp | Document | Previous Version | New Version | Change | Author |
+|-----------|----------|------------------|-------------|--------|--------|
+| 2026-11-29T11:44:13-06:00 | `index.md` | 1.2.0 | 1.3.0 | Updated SEO title and description, linked the V2K research document, and added archive navigation. | GitHub Copilot |
+| 2026-11-29T11:44:13-06:00 | `scenarios/002-aerial-observations.md` | N/A | 1.0.0 | Added governed metadata, required scenario sections, and revision history; reported observations preserved verbatim in the protected Original Observation section. | GitHub Copilot |
+| 2026-11-29T11:44:13-06:00 | `scenarios/INDEX.md` | 1.1.1 | 1.2.0 | Added SCN-002. | GitHub Copilot |
+| 2026-11-29T11:44:13-06:00 | `MANUAL.md` | 1.2.0 | 1.3.0 | Linked SCN-002 in Supporting Records. | GitHub Copilot |
+| 2026-11-29T11:44:13-06:00 | `README.md` | 1.5.0 | 1.5.1 | Editorial: straightened a curly apostrophe in a heading. | GitHub Copilot |
+| 2026-11-29T11:44:13-06:00 | `research/001-voice-to-skull-v2k.md` | 1.0.0 | 1.0.1 | Editorial: corrected heading hierarchy (single H1 title; numbered sections now H2); body text unchanged. | GitHub Copilot |
+| 2026-11-29T11:44:13-06:00 | `docs/audits/PHASE-1-REPOSITORY-AUDIT.md` | 1.0.0 | 1.0.1 | Editorial: American spelling ("programs"). | GitHub Copilot |
+| 2026-11-29T11:44:13-06:00 | `docs/research/PHASE-2A-SCIENTIFIC-BIBLIOGRAPHY.md` | 1.3.0 | 1.3.1 | Editorial: "web sites" to "websites". | GitHub Copilot |
+| 2026-11-29T11:44:13-06:00 | `_config.yml` | N/A | N/A | Enabled jekyll-seo-tag, jekyll-sitemap, and jekyll-titles-from-headings alongside jekyll-relative-links; excluded templates from the sitemap; refined site description (incorporates PR #16). | GitHub Copilot |
+| 2026-11-29T11:44:13-06:00 | `_includes/head.html` | N/A | N/A | Replaced manual title and description tags with the jekyll-seo-tag output (canonical, Open Graph, Twitter metadata). | GitHub Copilot |
+| 2026-11-29T11:44:13-06:00 | `robots.txt` | N/A | N/A | Added the sitemap URL (incorporates PR #16). | GitHub Copilot |
+
+## 2026-11-28
+
+| Timestamp | Document | Previous Version | New Version | Change | Author |
+|-----------|----------|------------------|-------------|--------|--------|
+| 2026-11-28T23:59:01Z | `index.md` | 1.1.0 | 1.2.0 | Added scenario navigation, public research references, ethical principles and lawful assistance resources (backfilled from the document revision history). | Kevin Mahan |
+| 2026-11-28T23:59:00Z | `index.md` | 1.0.0 | 1.1.0 | Reorganized the public landing page around the full research abstract, ethical implications, scientific foundation, evidence standards and lawful accountability (backfilled from the document revision history). | Kevin Mahan |
+
 ## 2026-11-27
 
 | Timestamp | Document | Previous Version | New Version | Change | Author |

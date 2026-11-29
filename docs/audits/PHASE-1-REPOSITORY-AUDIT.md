@@ -2,9 +2,9 @@
 Document Title: Phase 1 Repository Baseline Audit
 Document ID: AUD-PHASE1-001
 Author: GitHub Copilot
-Version: 1.0.0
+Version: 1.0.1
 Created: 2026-11-16T13:33:35-06:00
-Last Updated: 2026-11-16T13:35:58-06:00
+Last Updated: 2026-11-29T11:44:13-06:00
 ---
 
 # Phase 1 Repository Baseline Audit
@@ -143,7 +143,7 @@ Coverage describes what the repository documents, not whether a mechanism was us
 | Auditory perception research | Ambiguous noise and speech-like interpretation are acknowledged; no study is cited. | Research lead. |
 | Audio forensic methodologies | The manual specifies proposed preservation, analysis, and independent review practices but cites no external methodology standard or source. | Documented repository procedure, not an externally validated forensic standard. |
 | Relevant patents | Patent category is noted; no number, title, assignee, filing, or grant is identified. | No patent claim assessed. |
-| Historical government programmes | The references chapter says no specific document is cited and explicitly rejects inferring a connection from program names. | No documentary relationship established. |
+| Historical government programs | The references chapter says no specific document is cited and explicitly rejects inferring a connection from program names. | No documentary relationship established. |
 | Government-funded research contracts | No contract number, agency, performer, statement of work, or result identified. | No contract assessed. |
 
 The audit assessed source traceability against the files present, not the truth or quality of uncited external publications. No external publication, patent database, government archive, or contracting database was independently searched for this report. A source should be marked **DOCUMENTED SCIENCE** only after a specific source and relevant claim are verified; a patent remains **PATENT CLAIM** unless independent evidence supports more. A demonstrable capability remains **EXPERIMENTALLY DEMONSTRATED CAPABILITY**, not evidence of use in a particular event. Repository observations remain **PERSONAL OBSERVATION**; unsupported explanatory statements remain **RESEARCH HYPOTHESIS** or **UNVERIFIED CLAIM**, as appropriate.
@@ -247,3 +247,4 @@ At baseline, the audit confirmed the repository and commit SHA in Section 2, rev
 | Version | Timestamp | Description | Author |
 |---|---|---|---|
 | 1.0.0 | 2026-11-16T13:35:58-06:00 | Initial Phase 1 repository baseline audit, including completed documentation validation. | GitHub Copilot |
+| 1.0.1 | 2026-11-29T11:44:13-06:00 | Editorial correction: changed the British spelling "programmes" to the American "programs" in the historical-programs row; no finding was changed. | GitHub Copilot |
