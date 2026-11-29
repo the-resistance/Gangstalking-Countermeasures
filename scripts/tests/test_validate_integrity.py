@@ -423,5 +423,60 @@ class AdministrativeClassificationTests(IntegrityTestCase):
         self.assertFails(document(rows=BASE_ROWS + [joined], version="1.2.0"), "INTEGRITY-010")
 
 
+
+class DelegatedHistoryTests(IntegrityTestCase):
+    SECOND = row("1.1.0", TS_NEW, "Moved history.")
+
+    def page(self, rows, section="Doc Revision History"):
+        return (
+            f"---\nDocument Title: Page\nDocument ID: DOC-002\nAuthor: {AUTHOR}\nVersion: 1.0.0\n"
+            f"Created: {CREATED}\nLast Updated: {TS_BASE}\n---\n\n# Page\n\n## {section}\n\n"
+            "| Version | Timestamp | Description | Author |\n|---------|-----------|-------------|--------|\n"
+            + "\n".join(rows)
+            + f"\n\n## Revision History\n\n| Version | Timestamp | Description | Author |\n|---|---|---|---|\n"
+            f"{row('1.0.0', TS_BASE, 'Initial.')}\n"
+        )
+
+    def delegating(self):
+        text = document(rows=BASE_ROWS + [self.SECOND], version="1.1.0")
+        head, _, _ = text.partition("\n## Revision History")
+        return head.replace(
+            f"Last Updated: {TS_BASE}\n---",
+            f"Last Updated: {TS_BASE}\nRevision History Page: page.md\nRevision History Section: Doc Revision History\n---",
+        )
+
+    def run_pair(self, page_text):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            self.git(root, "init", "-q")
+            (root / "doc.md").write_text(document(), encoding="utf-8")
+            self.git(root, "add", ".")
+            self.git(root, "commit", "-q", "-m", "base")
+            (root / "doc.md").write_text(self.delegating(), encoding="utf-8")
+            (root / "page.md").write_text(page_text, encoding="utf-8")
+            return subprocess.run(
+                ["python3", str(SCRIPT), "--root", str(root), "--base", "HEAD"], capture_output=True, text=True
+            )
+
+    def test_relocated_history_with_all_rows_passes(self):
+        result = self.run_pair(self.page(BASE_ROWS + [self.SECOND]))
+        self.assertEqual(result.returncode, 0, result.stdout)
+
+    def test_relocated_history_with_removed_row_fails(self):
+        result = self.run_pair(self.page([self.SECOND]))
+        self.assertEqual(result.returncode, 1)
+        self.assertIn("INTEGRITY-012", result.stdout)
+
+    def test_relocated_history_with_altered_row_fails(self):
+        altered = [row("1.0.0", TS_BASE, "Rewritten.")]
+        result = self.run_pair(self.page(altered + [self.SECOND]))
+        self.assertEqual(result.returncode, 1)
+        self.assertIn("INTEGRITY-012", result.stdout)
+
+    def test_missing_delegated_section_fails(self):
+        result = self.run_pair(self.page(BASE_ROWS + [self.SECOND], section="Other History"))
+        self.assertEqual(result.returncode, 1)
+        self.assertIn("INTEGRITY-007", result.stdout)
+
 if __name__ == "__main__":
     unittest.main()

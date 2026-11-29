@@ -6,6 +6,13 @@ This file records completed repository documentation changes in reverse chronolo
 
 | Timestamp | Document | Previous Version | New Version | Change | Author |
 |-----------|----------|------------------|-------------|--------|--------|
+| 2026-11-29T12:12:44-06:00 | `index.md` | 1.3.0 | 1.4.0 | Displayed the current version (from front matter) beneath the project title as a link to the revision history page, and relocated the revision history table to `revision-history.md` with every prior row preserved unchanged. | GitHub Copilot |
+| 2026-11-29T12:12:44-06:00 | `revision-history.md` | N/A | 1.0.0 | Added the dedicated revision history page with homepage navigation, back-link, and SEO metadata. | GitHub Copilot |
+| 2026-11-29T12:12:44-06:00 | `scripts/README.md` | 1.2.1 | 1.3.0 | Documented delegated revision history pages. | GitHub Copilot |
+| 2026-11-29T12:12:44-06:00 | `scripts/validate_versions.py` | N/A | N/A | Resolved delegated revision history; baseline rows must remain unchanged and in order. | GitHub Copilot |
+| 2026-11-29T12:12:44-06:00 | `scripts/validate_integrity.py` | N/A | N/A | Resolved delegated revision history for INTEGRITY-007 and INTEGRITY-012; relocated rows remain protected. | GitHub Copilot |
+| 2026-11-29T12:12:44-06:00 | `scripts/tests/test_validate_versions.py` | N/A | N/A | Added delegated revision history regression tests. | GitHub Copilot |
+| 2026-11-29T12:12:44-06:00 | `scripts/tests/test_validate_integrity.py` | N/A | N/A | Added delegated revision history regression tests. | GitHub Copilot |
 | 2026-11-29T11:44:13-06:00 | `index.md` | 1.2.0 | 1.3.0 | Updated SEO title and description, linked the V2K research document, and added archive navigation. | GitHub Copilot |
 | 2026-11-29T11:44:13-06:00 | `scenarios/002-aerial-observations.md` | N/A | 1.0.0 | Added governed metadata, required scenario sections, and revision history; reported observations preserved verbatim in the protected Original Observation section. | GitHub Copilot |
 | 2026-11-29T11:44:13-06:00 | `scenarios/INDEX.md` | 1.1.1 | 1.2.0 | Added SCN-002. | GitHub Copilot |
