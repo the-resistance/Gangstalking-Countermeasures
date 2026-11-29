@@ -85,7 +85,10 @@ The author reports recurring beeps around changes in activity or awakening. Cond
 
 ### 2. Reported aerial observations and apparent speed matching
 
-The author describes apparent drone movement coinciding with vehicle travel. Apparent relative movement alone cannot establish tracking, identity, intent or coordination. Maintain normal safe driving, avoid pursuit or confrontation, and seek independent assessment of any specific aviation safety concern. Historical source records and incident-specific corroboration remain to be located.
+The author reports nighttime sightings of illuminated aerial objects, sometimes apparently present for periods estimated at up to twelve hours, with apparent departures around sunrise and swaying during strong winds. The author describes apparent relative positioning during rollerblading and vehicle travel, including changes after visibility was interrupted. These firsthand recollections raise exploratory questions about aerial movement and positioning; three submitted recordings are available for independent review.
+
+[Detailed Observations and Video Documentation](scenarios/002-aerial-observations.md)
+
 
 ### 3. Unexplained perceived speech and auditory technology research
 
