@@ -23,7 +23,7 @@ The author raised questions about whether the apparent motion was related to the
 - [Recording 2](https://youtu.be/tSFdi81BOuQ)
 - [Recording 3 — driving, as described by the author](https://youtu.be/Zxd0CdRPrwg)
 
-The author identifies one of the first two recordings as the rollerblading video titled GabeStalker. Exact link-to-title mapping, recording dates, locations and footage contents await verification.
+The author identifies one of the first two recordings as the rollerblading video. Exact link-to-title mapping, recording dates, locations and footage contents await verification.
 
 ## Safety and independent review
 
