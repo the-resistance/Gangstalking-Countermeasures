@@ -140,6 +140,78 @@ class EndToEndTests(unittest.TestCase):
         self.assertIn("VERSION-007", result.stdout)
 
 
+class DelegatedHistoryTests(unittest.TestCase):
+    FIRST = "| 1.0.0 | 2026-10-08T09:00:00-05:00 | Initial. | Kevin Mahan |"
+    SECOND = "| 1.1.0 | 2026-11-20T09:00:00-06:00 | Moved history. | Kevin Mahan |"
+
+    def run_git(self, root, *args):
+        subprocess.run(
+            ["git", "-c", "user.name=t", "-c", "user.email=t@example.com", "-c", "commit.gpgsign=false", "-C", str(root), *args],
+            check=True,
+            capture_output=True,
+            text=True,
+        )
+
+    def meta(self, doc_id, version, updated, extra=""):
+        return (
+            f"---\nDocument Title: {doc_id}\nDocument ID: {doc_id}\nAuthor: Kevin Mahan\nVersion: {version}\n"
+            f"Created: 2026-10-08T09:00:00-05:00\nLast Updated: {updated}\n{extra}---\n\n"
+        )
+
+    TABLE = "| Version | Timestamp | Description | Author |\n|---|---|---|---|\n"
+
+    def validate(self, page_rows):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            self.run_git(root, "init", "-q")
+            (root / "CHANGELOG.md").write_text(
+                "| 2026-11-01T00:00:00-06:00 | `doc.md` | N/A | 1.0.0 | Created. | A |\n", encoding="utf-8"
+            )
+            (root / "doc.md").write_text(
+                self.meta("DOC-001", "1.0.0", "2026-10-08T09:00:00-05:00")
+                + "# Doc\n\n## Revision History\n\n" + self.TABLE + self.FIRST + "\n",
+                encoding="utf-8",
+            )
+            self.run_git(root, "add", ".")
+            self.run_git(root, "commit", "-q", "-m", "base")
+            base = subprocess.run(
+                ["git", "-C", str(root), "rev-parse", "HEAD"], capture_output=True, text=True, check=True
+            ).stdout.strip()
+            (root / "doc.md").write_text(
+                self.meta(
+                    "DOC-001", "1.1.0", "2026-11-20T09:00:00-06:00",
+                    "Revision History Page: hist.md\nRevision History Section: Doc Revision History\n",
+                )
+                + "# Doc\n",
+                encoding="utf-8",
+            )
+            (root / "hist.md").write_text(
+                self.meta("DOC-002", "1.0.0", "2026-11-20T09:00:00-06:00")
+                + "# Hist\n\n## Doc Revision History\n\n" + self.TABLE + "\n".join(page_rows) + "\n\n"
+                "## Revision History\n\n" + self.TABLE
+                + "| 1.0.0 | 2026-11-20T09:00:00-06:00 | Initial. | Kevin Mahan |\n",
+                encoding="utf-8",
+            )
+            return subprocess.run(
+                ["python3", str(SCRIPT), "--root", str(root), "--base", base], capture_output=True, text=True
+            )
+
+    def test_relocated_history_with_preserved_rows_passes(self):
+        result = self.validate([self.FIRST, self.SECOND])
+        self.assertEqual(result.returncode, 0, result.stdout)
+
+    def test_relocated_history_with_altered_baseline_row_fails(self):
+        altered = self.FIRST.replace("Initial.", "Rewritten.")
+        result = self.validate([altered, self.SECOND])
+        self.assertEqual(result.returncode, 1)
+        self.assertIn("baseline revision history entries were altered", result.stdout)
+
+    def test_relocated_history_missing_current_version_fails(self):
+        result = self.validate([self.FIRST])
+        self.assertEqual(result.returncode, 1)
+        self.assertIn("VERSION-005", result.stdout)
+
+
 class TimestampTests(unittest.TestCase):
     def test_strict_timestamp_rejections(self):
         for value in ("2026-11-27 10:00:00Z", "2026-11-27T10:00Z",

@@ -109,6 +109,31 @@ def document_revision_history(text: str) -> str:
     return "\n".join(lines[headings[-1] + 1 :]) if headings else ""
 
 
+def delegated_history(text: str, metadata: dict[str, str], read) -> str | None:
+    """Return the revision history section a document delegates to another page, or None if it keeps its own.
+
+    A document delegates with the `Revision History Page` and `Revision History Section` metadata fields.
+    `read` maps a repository-relative path to its text, or None when the page is unavailable.
+    """
+    page, section = metadata.get("Revision History Page"), metadata.get("Revision History Section")
+    if not page or not section:
+        return None
+    page_text = read(page)
+    if page_text is None:
+        return ""
+    lines = page_text.splitlines()
+    start = next((i for i, line in enumerate(lines) if re.fullmatch(rf"##\s+{re.escape(section)}\s*", line)), None)
+    if start is None:
+        return ""
+    end = next((i for i in range(start + 1, len(lines)) if re.match(r"^#{1,2}\s", lines[i])), len(lines))
+    return "\n".join(lines[start + 1 : end])
+
+
+def effective_history(text: str, metadata: dict[str, str], read) -> str:
+    delegated = delegated_history(text, metadata, read)
+    return document_revision_history(text) if delegated is None else delegated
+
+
 def version_tuple(value: str) -> tuple[int, int, int] | None:
     if not VERSION_RE.fullmatch(value):
         return None
@@ -291,6 +316,13 @@ def main() -> int:
         print(f"VERSION-008: {error}")
         return 1
 
+    def read_current(path: str) -> str | None:
+        target = root / path
+        return target.read_text(encoding="utf-8") if target.is_file() else None
+
+    def read_baseline(path: str) -> str | None:
+        return content_at(root, baseline, path) if baseline else None
+
     markdown = sorted(
         path
         for path in root.rglob("*.md")
@@ -319,7 +351,7 @@ def main() -> int:
             errors.append((relative, "VERSION-003: Last Updated is not a valid offset-aware ISO 8601 timestamp."))
         if created and updated and updated < created:
             errors.append((relative, "VERSION-004: Last Updated is earlier than Created."))
-        rows = revision_rows(document_revision_history(text))
+        rows = revision_rows(effective_history(text, metadata, read_current))
         matching = [row for row in rows if row[0] == version]
         if not rows:
             errors.append((relative, "VERSION-005: revision history table is missing."))
@@ -341,7 +373,8 @@ def main() -> int:
                 errors.append((relative, f"VERSION-005: revision history is not chronological at version {revision_version}."))
             previous_revision_time = revision_time
 
-        if relative not in changes:
+        history_page = metadata.get("Revision History Page")
+        if relative not in changes and not (history_page and history_page in changes):
             continue
         previous_text = content_at(root, baseline, relative) if baseline else None
         if previous_text is None:
@@ -397,7 +430,7 @@ def main() -> int:
             for problem in validate_version_transition(
                 old_version,
                 previous.get("Last Updated", ""),
-                revision_rows(document_revision_history(previous_text)),
+                revision_rows(effective_history(previous_text, previous, read_baseline)),
                 version,
                 rows,
             ):
@@ -413,6 +446,11 @@ def main() -> int:
                 errors.append((relative, "VERSION-008: revision history must record the new version, modification timestamp, and author."))
         elif version != previous.get("Version"):
             errors.append((relative, "VERSION-007: version changed without a substantive content change."))
+        if history_page:
+            baseline_rows = revision_rows(effective_history(previous_text, previous, read_baseline))
+            message = "VERSION-007: baseline revision history entries were altered, reordered, or removed."
+            if baseline_rows != rows[: len(baseline_rows)] and (relative, message) not in errors:
+                errors.append((relative, message))
 
     errors.extend(validate_changelog(root))
     if errors:

@@ -2,9 +2,9 @@
 Document Title: Documentation Validation Tools
 Document ID: GOV-VALIDATION-001
 Author: Kevin Mahan
-Version: 1.2.1
+Version: 1.3.0
 Created: 2026-10-08T10:36:37-05:00
-Last Updated: 2026-11-27T04:44:42-06:00
+Last Updated: 2026-11-29T12:12:44-06:00
 ---
 
 # Documentation Validation Tools
@@ -44,6 +44,10 @@ The integrity validator uses stable `Original Observation` sections and matching
 
 The validator cannot judge whether a correction is factually justified; that remains a human review under [AD-005](../governance/ANTI_DRIFT.md). `governance/ANTI_DRIFT.md` itself uses supersession wording in rule text outside a revision row, so editing that document currently requires human review of a reported `INTEGRITY-010` result.
 
+## Delegated Revision History
+
+A document may keep its revision history on a dedicated page by adding `Revision History Page` (a repository-relative path) and `Revision History Section` (the exact `##` heading on that page) to its front matter. The homepage uses this with `revision-history.md`. All three validators then read the document's revision rows from the named section instead of an in-document `## Revision History`, and apply the same rules as for in-document history: `VERSION-005` and `VERSION-007` use the delegated rows, `INTEGRITY-007` requires the delegated section to exist, `INTEGRITY-012` checks its row structure, and every baseline revision row must remain unchanged and in order, including when the document is moved to delegation. A change to the delegated page alone is validated against the delegating document. The page keeps its own `## Revision History` for its own versions. Altering, removing, or reordering relocated rows is rejected; only the location of the table changes.
+
 ## Structured Document Editing
 
 Existing validators enforce: front matter and revision-table structure, creation timestamp preservation, version increments, revision/metadata agreement, changelog entry format, protected-record preservation, and baseline revision-row preservation. They do not detect an omitted `CHANGELOG.md` entry for a specific document, review each deletion for you, or verify that a new revision row was written on its own line beyond rejecting concatenated rows; confirm those with `git diff` before publication.
@@ -67,3 +71,4 @@ python3 -m unittest discover -s scripts/tests
 | 1.1.0 | 2026-11-26T23:00:11-06:00 | Documented cumulative revision-chain validation for VERSION-007 and the validator regression tests. | Kevin Mahan |
 | 1.2.0 | 2026-11-27T04:14:59-06:00 | Documented INTEGRITY-010 section-aware correction records, INTEGRITY-011 and INTEGRITY-012 structural checks, structured-editing enforcement limits, and the integrity regression tests. | Kevin Mahan |
 | 1.2.1 | 2026-11-27T04:44:42-06:00 | Documented finding-specific correction resolution, strict full-field timestamp validation, and conservative administrative revision classification for INTEGRITY-010. | Kevin Mahan |
+| 1.3.0 | 2026-11-29T12:12:44-06:00 | Documented delegated revision history pages and how the validators resolve and protect them. | Kevin Mahan |

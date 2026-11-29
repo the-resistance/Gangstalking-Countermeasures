@@ -8,6 +8,7 @@ import datetime as dt
 import re
 import subprocess
 import sys
+from collections.abc import Callable
 from dataclasses import dataclass, field
 from pathlib import Path
 
@@ -132,6 +133,26 @@ PROTECTED_MARKER_RE = re.compile(r"<!--\s*(BEGIN|END) PROTECTED:\s*([\w-]+)\s*--
 SUPERSEDED_RE = re.compile(r"(?i)\bsupersed(?:e|ed|es)\b")
 SEMVER_RE = re.compile(r"^\d+\.\d+\.\d+$")
 IDENTIFIER_RE = re.compile(r"\b[A-Z]{2,6}-\d{3,8}(?:-\d{3})?\b")
+def delegated_history(metadata: dict[str, str]) -> tuple[str, str] | None:
+    """Return the (page, section title) a document delegates its revision history to, if any."""
+    page, section = metadata.get("Revision History Page"), metadata.get("Revision History Section")
+    return (page, section) if page and section else None
+
+
+def history_table(
+    text: str, read: Callable[[str], str | None]
+) -> tuple[list[tuple[int, tuple[str, ...]]], list[str]]:
+    """Return a document's revision rows, reading them from the delegated page when it delegates its history."""
+    delegation = delegated_history(front_matter(text))
+    if delegation is None:
+        return revision_table(analyze(text))
+    page_text = read(delegation[0])
+    structure = analyze(page_text) if page_text is not None else None
+    if structure is None or not sections_titled(structure, (delegation[1],)):
+        return [], [f"Delegated revision history section '{delegation[1]}' was not found in {delegation[0]}."]
+    return revision_table(structure, (delegation[1],))
+
+
 NON_RECORD_PREFIXES = {"SHA", "MD", "UTF", "ISO", "RFC", "CVE", "HTTP"}
 FINDING_TERMS_RE = re.compile(
     r"(?i)\b(?:finding|observation|evidence|appendment|hypothesis|conclusion|claim|statement|incident|result|verification)s?\b"
@@ -296,11 +317,13 @@ def offset_timestamp(value: str) -> dt.datetime | None:
         return None
 
 
-def revision_table(structure: Structure) -> tuple[list[tuple[int, tuple[str, ...]]], list[str]]:
+def revision_table(
+    structure: Structure, titles: tuple[str, ...] = REVISION_TITLES
+) -> tuple[list[tuple[int, tuple[str, ...]]], list[str]]:
     """Return well-formed revision rows as (line number, cells) and structural problems."""
     rows: list[tuple[int, tuple[str, ...]]] = []
     problems: list[str] = []
-    for section in sections_titled(structure, REVISION_TITLES):
+    for section in sections_titled(structure, titles):
         for index in range(section.start, section.end):
             line = structure.lines[index]
             if structure.kinds[index] != "text" or not line.strip().startswith("|"):
@@ -722,13 +745,29 @@ def main() -> int:
                     identifier,
                 )
 
+    def read_current(path: str) -> str | None:
+        target = root / path
+        return target.read_text(encoding="utf-8") if target.is_file() else None
+
+    def read_base(path: str) -> str | None:
+        return git_content(root, base, path) if base else None
+
     for path in sorted(root.rglob("*.md")):
         if ".git" in path.parts or path.name == "CHANGELOG.md":
             continue
         text = path.read_text(encoding="utf-8")
         relative = path.relative_to(root).as_posix()
         metadata = front_matter(text)
-        if metadata and not re.search(r"(?m)^##\s+(?:Template )?Revision History\s*$", text):
+        delegation = delegated_history(metadata)
+        if delegation:
+            for problem in history_table(text, read_current)[1]:
+                report(
+                    relative,
+                    "INTEGRITY-012" if "malformed" in problem or "invalid" in problem or "duplicate" in problem else "INTEGRITY-007",
+                    problem,
+                    "Keep the delegated revision history section present with one complete four-cell row per line and one row per version.",
+                )
+        elif metadata and not re.search(r"(?m)^##\s+(?:Template )?Revision History\s*$", text):
             report(relative, "INTEGRITY-007", "Revision history section is missing.", "Restore the revision history section.", text, "Document ID")
         if path.parent != root / "templates":
             structure = analyze(text)
@@ -763,6 +802,12 @@ def main() -> int:
                 )
 
     if base:
+        for path in sorted(root.rglob("*.md")):
+            if ".git" in path.parts or path.name == "CHANGELOG.md":
+                continue
+            delegation = delegated_history(front_matter(path.read_text(encoding="utf-8")))
+            if delegation and delegation[0] in changed:
+                changed.add(path.relative_to(root).as_posix())
         for relative in sorted(changed):
             if not relative.endswith(".md") or relative == "CHANGELOG.md":
                 continue
@@ -847,8 +892,8 @@ def main() -> int:
                             identifier,
                         )
 
-            old_rows, old_row_problems = revision_table(analyze(old))
-            current_rows = revision_table(analyze(current))[0]
+            old_rows, old_row_problems = history_table(old, read_base)
+            current_rows = history_table(current, read_current)[0]
             if old_rows and not old_row_problems:
                 before_rows = [cells for _, cells in old_rows]
                 after_rows = [cells for _, cells in current_rows]
