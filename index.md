@@ -120,3 +120,9 @@ The report presented the interviewees' technological hypotheses alongside a loca
 | 1.0.0 | 2026-11-16T16:28:42-06:00 | Added the root-source Pages landing page with site-relative research navigation, scope limitations, and deployment-status disclosure. | GitHub Copilot |
 | 1.1.0 | 2026-11-28T23:59:00Z | Reorganized the public landing page around the full research abstract, ethical implications, scientific foundation, evidence standards and lawful accountability. | Kevin Mahan |
 | 1.2.0 | 2026-11-28T23:59:01Z | Added scenario navigation, public research references, ethical principles and lawful assistance resources. | Kevin Mahan |
+
+---
+
+*“Look on my Works, ye Mighty, and despair!”*
+
+— Percy Bysshe Shelley, *Ozymandias* (1818)
