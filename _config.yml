@@ -1,18 +1,30 @@
 title: Gangstalking Countermeasures
-description: Research archive for surveillance research, auditory phenomena, signal analysis, and evidence preservation.
+description: Research archive on reported auditory and aerial experiences, surveillance technology, evidence preservation, research ethics, and lawful accountability.
 theme: minima
 markdown: kramdown
 header_pages:
   - index.md
 plugins:
   - jekyll-relative-links
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-titles-from-headings
 relative_links:
   enabled: true
+titles_from_headings:
+  enabled: true
+  strip_title: false
+  collections: false
 defaults:
   - scope:
       path: ""
       type: pages
     values:
       layout: default
+  - scope:
+      path: "templates"
+      type: pages
+    values:
+      sitemap: false
 url: "https://the-resistance.github.io"
 baseurl: "/Gangstalking-Countermeasures"

@@ -2,9 +2,9 @@
 Document Title: Voice-to-Skull (V2K) Observations, Proposed Technologies, and the Search for Answers
 Document ID: RSH-001
 Author: Kevin Mahan
-Version: 1.0.0
+Version: 1.0.1
 Created: 2026-11-03T13:12:20-06:00
-Last Updated: 2026-11-03T13:12:20-06:00
+Last Updated: 2026-11-29T11:44:13-06:00
 ---
 
 # Voice-to-Skull (V2K)
@@ -18,7 +18,7 @@ Last Updated: 2026-11-03T13:12:20-06:00
 
 ---
 
-# 1. Introduction: Why I Started Investigating
+## 1. Introduction: Why I Started Investigating
 
 My name is Kevin.
 
@@ -54,9 +54,9 @@ that other investigators can independently reproduce.
 
 ---
 
-# 2. Statement of the Problem
+## 2. Statement of the Problem
 
-## 2.1 Voice Impersonation and Misrepresentation
+### 2.1 Voice Impersonation and Misrepresentation
 
 Modern technology can generate synthetic speech, imitate vocal
 characteristics, and produce convincing artificial conversations.
@@ -82,7 +82,7 @@ or other identifiable mechanisms.
 
 No particular mechanism or intentional actor is presumed.
 
-## 2.2 Potential Behavioral Consequences
+### 2.2 Potential Behavioral Consequences
 
 A person who believes they have heard a familiar individual making
 threatening, insulting, or incriminating statements might react
@@ -99,7 +99,7 @@ about the speaker's identity.
 
 ---
 
-# 3. Background: Relevant Technologies
+## 3. Background: Relevant Technologies
 
 The term "Voice-to-Skull" is used in various discussions to describe
 the alleged delivery of speech directly into human auditory perception.
@@ -109,7 +109,7 @@ It is not itself a standardized scientific classification.
 Several documented technologies and phenomena are relevant to
 investigating these claims.
 
-## 3.1 Microwave Auditory Effect
+### 3.1 Microwave Auditory Effect
 
 Also called the Frey effect.
 
@@ -122,7 +122,7 @@ investigators.
 The existence of this effect does not establish that a particular
 reported experience was caused by microwave exposure.
 
-## 3.2 Electromagnetic Interference
+### 3.2 Electromagnetic Interference
 
 Electronic devices can sometimes unintentionally detect or
 demodulate electromagnetic signals.
@@ -135,7 +135,7 @@ Possible manifestations include:
 - Modulation artifacts
 - Distortion involving electronic equipment
 
-## 3.3 Directional Audio
+### 3.3 Directional Audio
 
 Directional loudspeaker systems can concentrate audible sound
 within a relatively narrow region.
@@ -143,7 +143,7 @@ within a relatively narrow region.
 Some systems employ ultrasonic carriers and nonlinear acoustic
 propagation to generate audible sound.
 
-## 3.4 Synthetic Speech and Voice Cloning
+### 3.4 Synthetic Speech and Voice Cloning
 
 Artificial intelligence systems can generate speech resembling
 human voices.
@@ -161,7 +161,7 @@ These are established computational capabilities.
 
 Their use in any specific incident requires separate verification.
 
-## 3.5 Audio Processing and Perceptual Effects
+### 3.5 Audio Processing and Perceptual Effects
 
 High microphone gain, compression, automatic gain control,
 electrical interference, and background noise can produce
@@ -175,7 +175,7 @@ when evaluating unusual recordings.
 
 ---
 
-# 4. Proposed Terminology and Working Hypotheses
+## 4. Proposed Terminology and Working Hypotheses
 
 The following terms are descriptive classifications developed
 for this research manual.
@@ -186,7 +186,7 @@ or proof of an underlying technology.
 Their purpose is to make observations easier to document,
 compare, and test.
 
-## 4.1 Synthetic Conversational Simulation (SCS)
+### 4.1 Synthetic Conversational Simulation (SCS)
 
 **Definition:**
 
@@ -208,7 +208,7 @@ a developing scenario.
 - Does the apparent conversation persist across recording devices?
 - Is there evidence of an external audio source?
 
-## 4.2 Conversational Role Simulation (CRS)
+### 4.2 Conversational Role Simulation (CRS)
 
 **Definition:**
 
@@ -226,7 +226,7 @@ coordinated conversation.
 Determine whether identifiable speech is present and whether
 speaker changes can be independently verified.
 
-## 4.3 Synthetic Vocal Identity Misattribution (SVIM)
+### 4.3 Synthetic Vocal Identity Misattribution (SVIM)
 
 **Definition:**
 
@@ -252,7 +252,7 @@ personally known to the observer.
 A familiar-sounding voice does not independently establish
 that the familiar person participated in the recording.
 
-## 4.4 Perceived Contextual Audio Responsiveness (PCAR)
+### 4.4 Perceived Contextual Audio Responsiveness (PCAR)
 
 **Definition:**
 
@@ -269,7 +269,7 @@ such as using electronic equipment or moving between environments.
 Determine whether a statistically repeatable relationship exists
 between an independently recorded event and the audio.
 
-## 4.5 Environmental Audio Coupling (EAC)
+### 4.5 Environmental Audio Coupling (EAC)
 
 **Definition:**
 
@@ -294,7 +294,7 @@ between environmental equipment and recorded or perceived audio.
 - Background-noise modulation
 - Recording artifacts
 
-## 4.6 Environmental Speech-like Pattern Formation (ESPF)
+### 4.6 Environmental Speech-like Pattern Formation (ESPF)
 
 **Definition:**
 
@@ -306,7 +306,7 @@ Determine whether recognizable speech is present in the
 recorded waveform or whether ambiguous noise is being
 interpreted as speech.
 
-## 4.7 High-Gain Vocal-like Artifacts (HGVA)
+### 4.7 High-Gain Vocal-like Artifacts (HGVA)
 
 **Definition:**
 
@@ -326,13 +326,13 @@ or ambiguous background noise.
 
 ---
 
-# 5. Personal Field Observations
+## 5. Personal Field Observations
 
 The following observations are recorded as personal reports.
 
 Their underlying causes have not yet been independently established.
 
-## 5.1 Environmental Machinery
+### 5.1 Environmental Machinery
 
 Speech-like sounds have sometimes appeared in environments
 containing electric motors, ventilation systems, or
@@ -341,13 +341,13 @@ air-conditioning equipment.
 The apparent characteristics may change depending on
 the surrounding equipment and background noise.
 
-## 5.2 Amplified Recordings
+### 5.2 Amplified Recordings
 
 Recordings made with an iPad or similar device have sometimes
 contained faint sounds that appear more speech-like when
 microphone gain or playback volume is increased.
 
-## 5.3 Bluetooth Audio Playback
+### 5.3 Bluetooth Audio Playback
 
 Some unusual audio characteristics have been noticed while
 listening through JBL Bluetooth headphones.
@@ -355,14 +355,14 @@ listening through JBL Bluetooth headphones.
 Potential effects from Bluetooth transmission, audio codecs,
 playback processing, and source recordings remain untested.
 
-## 5.4 Familiar-Sounding Voices
+### 5.4 Familiar-Sounding Voices
 
 Some perceived sounds have appeared to resemble voices
 of personally familiar individuals.
 
 The actual sources of these sounds have not been verified.
 
-## 5.5 Apparent Multi-Speaker Conversations
+### 5.5 Apparent Multi-Speaker Conversations
 
 At times, the sounds have appeared to involve multiple
 participants engaged in coordinated dialogue.
@@ -370,7 +370,7 @@ participants engaged in coordinated dialogue.
 This observation motivates the Synthetic Conversational
 Simulation hypothesis.
 
-## 5.6 Apparent Environmental Responsiveness
+### 5.6 Apparent Environmental Responsiveness
 
 Some sounds have appeared temporally connected to activities
 occurring nearby.
@@ -378,7 +378,7 @@ occurring nearby.
 The existence and strength of any such relationship
 require controlled testing.
 
-## 5.7 Apparent Recording Changes
+### 5.7 Apparent Recording Changes
 
 During file movement, copying, saving, or playback,
 some audio characteristics have appeared to change
@@ -399,37 +399,37 @@ file-integrity testing.
 
 ---
 
-# 6. Proposed Operating Models
+## 6. Proposed Operating Models
 
 The investigation will compare several competing explanations.
 
-## Model A: Conventional Acoustic Sources
+### Model A: Conventional Acoustic Sources
 
 Speech or speech-like sounds originate from ordinary
 environmental acoustic sources.
 
-## Model B: Electronic Interference
+### Model B: Electronic Interference
 
 Electronic equipment unintentionally detects or reproduces
 signals or electrical interference.
 
-## Model C: Recording and Playback Artifacts
+### Model C: Recording and Playback Artifacts
 
 Microphone processing, gain, compression, encoding, or
 playback introduces or emphasizes speech-like characteristics.
 
-## Model D: Auditory Pattern Recognition
+### Model D: Auditory Pattern Recognition
 
 Ambiguous environmental sounds are perceived as recognizable
 speech or familiar voices.
 
-## Model E: Externally Generated Synthetic Audio
+### Model E: Externally Generated Synthetic Audio
 
 An identifiable external system generates artificial speech
 that reaches the recording device or listener through
 an established transmission mechanism.
 
-## Model F: Radio-Frequency Auditory Mechanisms
+### Model F: Radio-Frequency Auditory Mechanisms
 
 A documented RF auditory mechanism is considered as a
 research hypothesis, subject to applicable physical
@@ -440,9 +440,9 @@ consistent with an initial observation.
 
 ---
 
-# 7. Evidence Collection Protocol
+## 7. Evidence Collection Protocol
 
-## 7.1 Required Incident Metadata
+### 7.1 Required Incident Metadata
 
 For every recording, document:
 
@@ -464,7 +464,7 @@ For every recording, document:
 - Nearby operating machinery
 - Relevant observations
 
-## 7.2 Recording Procedure
+### 7.2 Recording Procedure
 
 1. Record an environmental baseline.
 2. Document the equipment operating nearby.
@@ -481,7 +481,7 @@ but it should be accompanied by a normal-gain reference.
 Increasing gain does not establish the source or meaning
 of the amplified signal.
 
-## 7.3 Independent Listening Tests
+### 7.3 Independent Listening Tests
 
 Use multiple listeners who have not been told what words
 or voices they are expected to hear.
@@ -496,7 +496,7 @@ Compare:
 - Confidence ratings
 - Differences between original and processed audio
 
-## 7.4 File Integrity
+### 7.4 File Integrity
 
 Compute SHA-256 checksums immediately after acquiring
 each original file.
@@ -526,7 +526,7 @@ the original manifest.
 A checksum difference establishes that file contents differ;
 it does not, by itself, establish why they changed.
 
-## 7.5 Preservation Requirements
+### 7.5 Preservation Requirements
 
 Maintain:
 
@@ -543,7 +543,7 @@ Do not overwrite source files.
 
 ---
 
-# 8. Historical and Scientific Research
+## 8. Historical and Scientific Research
 
 Relevant research topics include:
 
@@ -568,7 +568,7 @@ or involvement in a particular incident.
 
 ---
 
-# 9. Legal and Investigative Considerations
+## 9. Legal and Investigative Considerations
 
 The purpose of the evidence protocol is to preserve material
 that may be evaluated by:
@@ -595,7 +595,7 @@ potential legal claims.
 
 ---
 
-# 10. Research Objectives
+## 10. Research Objectives
 
 The project will pursue the following objectives:
 
@@ -612,7 +612,7 @@ The project will pursue the following objectives:
 
 ---
 
-# 11. Conclusion
+## 11. Conclusion
 
 I began this investigation because I encountered experiences
 that I could not readily explain.
@@ -649,3 +649,4 @@ not the end of one.**
 | Version | Timestamp | Description | Author |
 |---------|-----------|-------------|--------|
 | 1.0.0 | 2026-11-03T13:12:20-06:00 | Initial publication of the Voice-to-Skull (V2K) research manual, supplied as working draft 0.1. | Kevin Mahan |
+| 1.0.1 | 2026-11-29T11:44:13-06:00 | Heading-structure correction: demoted the numbered section headings from level 1 to level 2 and their subsections to level 3 so the page has a single level-1 title; heading text, anchors, and all body text are unchanged. | Kevin Mahan |

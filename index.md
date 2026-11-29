@@ -2,12 +2,12 @@
 Document Title: Gangstalking Countermeasures Research Archive
 Document ID: SITE-PAGES-001
 Author: Kevin Mahan
-Version: 1.2.0
+Version: 1.3.0
 Created: 2026-11-16T16:05:25-06:00
-Last Updated: 2026-11-28T23:59:01Z
+Last Updated: 2026-11-29T11:44:13-06:00
 layout: default
-title: "Gangstalking Countermeasures — Khalisti | BlitzWaffe Defense"
-description: Research into technology misuse, human dignity, scientific evidence, ethical safeguards, and lawful accountability.
+title: Khalisti and BlitzWaffe Defense Research
+description: Research archive on reported auditory and aerial experiences, voice-to-skull and microwave auditory research, surveillance technology, evidence preservation, and lawful accountability.
 ---
 
 
@@ -41,7 +41,7 @@ The [audible-beeping scenario](scenarios/001-audible-beeping-transitioning.md) p
 
 ## From scientific capability to evidence
 
-The project examines [technology research](manual/04-technology-research.md), including RF auditory phenomena, directional acoustics and electromagnetic interference. The [scientific bibliography](docs/research/PHASE-2A-SCIENTIFIC-BIBLIOGRAPHY.md) and [citation audit](docs/audits/PHASE-2B-CITATION-URL-AUDIT.md) provide the source trail. A documented physical effect is distinct from evidence of its deployment, causation or responsibility in a particular event.
+The project examines [technology research](manual/04-technology-research.md), including RF auditory phenomena, directional acoustics and electromagnetic interference. The [scientific bibliography](docs/research/PHASE-2A-SCIENTIFIC-BIBLIOGRAPHY.md) and [citation audit](docs/audits/PHASE-2B-CITATION-URL-AUDIT.md) provide the source trail. A documented physical effect is distinct from evidence of its deployment, causation or responsibility in a particular event. The exploratory [voice-to-skull (V2K) research document](research/001-voice-to-skull-v2k.md) examines microwave auditory phenomena and related hypotheses separately from verified findings.
 
 ## Public research and institutional transparency
 
@@ -68,6 +68,14 @@ Prioritize personal safety and avoid confrontation or accusations based on ambig
 ## The objective
 
 Build a coherent public research resource that advances scientific understanding, protects human dignity and supports responsible technology governance. The standard is evidence before attribution, accountability before retaliation, and knowledge in service of humanity.
+
+### Explore the archive
+
+- [Research and investigative field manual](MANUAL.md)
+- [Scenario library](scenarios/INDEX.md)
+- [Countermeasure library](countermeasures/INDEX.md)
+- [Evidence model](docs/evidence-model.md)
+- [Repository architecture](docs/architecture/README.md)
 
 [Repository overview](README.md) · [Versioning policy](governance/VERSIONING.md) · [Anti-drift policy](governance/ANTI_DRIFT.md)
 
@@ -123,6 +131,7 @@ The report presented the interviewees' technological hypotheses alongside a loca
 | 1.0.0 | 2026-11-16T16:28:42-06:00 | Added the root-source Pages landing page with site-relative research navigation, scope limitations, and deployment-status disclosure. | GitHub Copilot |
 | 1.1.0 | 2026-11-28T23:59:00Z | Reorganized the public landing page around the full research abstract, ethical implications, scientific foundation, evidence standards and lawful accountability. | Kevin Mahan |
 | 1.2.0 | 2026-11-28T23:59:01Z | Added scenario navigation, public research references, ethical principles and lawful assistance resources. | Kevin Mahan |
+| 1.3.0 | 2026-11-29T11:44:13-06:00 | Updated SEO title and description, linked the V2K research document, and added archive navigation. | Kevin Mahan |
 
 ---
 

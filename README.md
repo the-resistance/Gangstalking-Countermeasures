@@ -8,7 +8,7 @@ This repository is a research archive and field manual for careful, evidence-foc
 
 Research topics include surveillance research; RF auditory phenomena and the microwave auditory effect; ultrasonic audio and directional audio; electromagnetic interference; audio forensics; digital evidence preservation; and signal analysis. A published physical effect or technical capability does not establish exposure, targeting, surveillance, or attribution in a specific incident.
 
-## Author’s Statement and Research Abstract
+## Author's Statement and Research Abstract
 
 **Kevin Mahan — Las Vegas, Nevada**
 
@@ -135,9 +135,9 @@ This is the author's personal statement of determination to continue documenting
 - **Document Title:** Observation & Countermeasure Field Manual
 - **Document ID:** README-001
 - **Author:** Kevin Mahan
-- **Version:** 1.5.0
+- **Version:** 1.5.1
 - **Created:** 2026-10-08T09:39:41-05:00
-- **Last Updated:** 2026-11-26T22:34:15-06:00
+- **Last Updated:** 2026-11-29T11:44:13-06:00
 
 ## Revision History
 
@@ -149,3 +149,4 @@ This is the author's personal statement of determination to continue documenting
 | 1.3.0 | 2026-11-16T16:28:42-06:00 | Added project identity, scoped research overview, bibliography and site navigation, evidence-status guidance, reproducible documentation checks, and contribution guidance. | Kevin Mahan |
 | 1.4.0 | 2026-11-25T21:29:28-06:00 | Added author’s statement and research abstract. | Kevin Mahan |
 | 1.5.0 | 2026-11-26T22:34:15-06:00 | Linked the Regulatory Oversight and Redress document from Start Here. | Kevin Mahan |
+| 1.5.1 | 2026-11-29T11:44:13-06:00 | Editorial correction: replaced a curly apostrophe with a straight apostrophe in the "Author's Statement and Research Abstract" heading to match the other apostrophes in this document; no content was changed. | Kevin Mahan |

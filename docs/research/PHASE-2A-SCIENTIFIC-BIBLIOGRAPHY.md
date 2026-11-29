@@ -2,9 +2,9 @@
 Document Title: Phase 2A Scientific Bibliography
 Document ID: RSH-PHASE2A-001
 Author: GitHub Copilot
-Version: 1.3.0
+Version: 1.3.1
 Created: 2026-11-16T13:57:21-06:00
-Last Updated: 2026-11-16T16:15:58-06:00
+Last Updated: 2026-11-29T11:44:13-06:00
 ---
 
 # Phase 2A Scientific Bibliography
@@ -98,7 +98,7 @@ The Phase 1 audit's primary Frey citation gap remains unresolved, as do the expe
 
 ## Source Verification Limitations
 
-Direct DNS access to PubMed, Crossref, DOI, and NIST web sites failed; an additional browser attempt to PubMed was blocked. The official NTIA, NIST, and NIME conference GitHub repositories were accessible. V1 was reviewed in the original technical document; V2 was reviewed only through its conference index and abstract; the two NIST records were metadata only. The DOI destinations, V2 full paper, full report texts, original Frey paper, and relevant standards were not accessed. This is a limited source review, not an exhaustive literature search or a completed resolution of the Phase 1 bibliography gap.
+Direct DNS access to PubMed, Crossref, DOI, and NIST websites failed; an additional browser attempt to PubMed was blocked. The official NTIA, NIST, and NIME conference GitHub repositories were accessible. V1 was reviewed in the original technical document; V2 was reviewed only through its conference index and abstract; the two NIST records were metadata only. The DOI destinations, V2 full paper, full report texts, original Frey paper, and relevant standards were not accessed. This is a limited source review, not an exhaustive literature search or a completed resolution of the Phase 1 bibliography gap.
 
 ## Cross-Reference Mapping
 
@@ -283,3 +283,4 @@ The following two revision records were present in commits on this unmerged bran
 | 1.1.0 | 2026-11-16T14:10:33-06:00 | Added a conference-indexed ultrasonic audio reference with abstract-only verification and explicit limitations. | GitHub Copilot |
 | 1.2.0 | 2026-11-16T14:47:17-06:00 | Consolidated Phase 2A.1 source reviews, access limitations, and the formal version correction into one increment from 1.1.0. | GitHub Copilot |
 | 1.3.0 | 2026-11-16T16:15:58-06:00 | Added a current source-review status summary and linked the separate citation URL audit while preserving the Phase 2A and Phase 2A.1 checkpoint records. | GitHub Copilot |
+| 1.3.1 | 2026-11-29T11:44:13-06:00 | Editorial correction: changed "web sites" to "websites" in the access-limitations record for consistent spelling; no source status was changed. | GitHub Copilot |
