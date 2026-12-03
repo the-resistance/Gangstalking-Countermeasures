@@ -2,9 +2,9 @@
 Document Title: Gangstalking Countermeasures Research Archive
 Document ID: SITE-PAGES-001
 Author: Kevin Mahan
-Version: 1.4.0
+Version: 1.5.0
 Created: 2026-11-16T16:05:25-06:00
-Last Updated: 2026-11-29T12:12:44-06:00
+Last Updated: 2026-12-03T15:54:41-06:00
 Revision History Page: revision-history.md
 Revision History Section: Homepage Revision History
 layout: default
@@ -34,6 +34,33 @@ My ethical and spiritual conviction is that all human beings are God's creations
 I believe concentrated power without accountability can encourage arrogance, moral overreach, and erosion of human boundaries, including when power is transferred across generations. Knowledge should be shared to support independent thought, scientific examination, public awareness, and responsible innovation. The purpose is education, transparency, human dignity, and lawful, nonviolent accountability—not retaliation.
 
 **Knowledge should serve humanity, never become an instrument of domination.**
+
+## Mission and project approach
+
+The Observation & Countermeasure Field Manual organizes reported experiences, environmental observations, technical research, evidence practices, and lawful, nonviolent defensive research. Its purpose is to help readers examine questions carefully over time; the homepage summarizes the work while the linked scenario, research, and evidence records preserve the detailed material.
+
+The project applies Khalisti's BlitzWaffe framework as a method for structured analysis. “Program dismantlement” means breaking a problem into testable questions, examining evidence and alternative explanations, and evaluating lawful defensive responses. It does not mean physical confrontation or destruction of people or property. Suspected coordination or intentional interference remains unestablished unless supported by evidence.
+
+The operating sequence is:
+
+**RESOLVE → PRECHECK → EXECUTE → VERIFY → COMMIT → RECOVER**
+
+- **Resolve:** Define the question and the investigative objective.
+- **Precheck:** Review existing records and identify what remains unknown.
+- **Execute:** Conduct appropriate observation, research, or analysis.
+- **Verify:** Assess the evidence, limitations, and alternative explanations.
+- **Commit:** Preserve findings that meet the stated evidence standard.
+- **Recover:** Correct errors and refine the method while preserving the historical record.
+
+The guiding principles are observation before conclusion, evidence before attribution, analysis before response, lawful defense through knowledge, continuous improvement, and preservation of source material. Detailed procedures and the framework's full description remain in the [repository overview](README.md#blitzwaffe-program-dismantlement), [field manual](MANUAL.md), and [evidence documentation standards](evidence/README.md).
+
+## Author's statement
+
+> “The more they mess with me, the more this repository will grow.”
+>
+> — Kevin Mahan
+
+This is the author's personal statement of determination to keep documenting and expanding the archive. It is not evidence of a particular cause, source, or responsible party.
 
 ## Why this matters
 
