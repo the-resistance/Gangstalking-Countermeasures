@@ -2,6 +2,13 @@
 
 This file records completed repository documentation changes in reverse chronological order. See the [Versioning Policy](governance/VERSIONING.md) for entry requirements.
 
+## 2026-12-03
+
+| Timestamp | Document | Previous Version | New Version | Change | Author |
+|-----------|----------|------------------|-------------|--------|--------|
+| 2026-12-03T15:54:41-06:00 | `index.md` | 1.4.0 | 1.5.0 | Added summaries of the mission, operating method, guiding principles, and author's statement to the Pages homepage while preserving evidence limitations and source links. | Kevin Mahan (AI-assisted) |
+| 2026-12-03T15:54:41-06:00 | `revision-history.md` | 1.0.0 | 1.1.0 | Recorded the homepage 1.5.0 revision and added this page's revision-history entry. | Kevin Mahan (AI-assisted) |
+
 ## 2026-11-29
 
 | Timestamp | Document | Previous Version | New Version | Change | Author |
